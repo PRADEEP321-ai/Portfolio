@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scroll to Top Button</title>
+  <style>
+    /* Style for the button */
+    #scrollToTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      display: none;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 18px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+    }
+
+    #scrollToTopBtn:hover {
+      background-color: #0056b3;
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+  <div style="height:1500px;">
+    <h1>Scroll down to see the button</h1>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTopBtn">↑ Top</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

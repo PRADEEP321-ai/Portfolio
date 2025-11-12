@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CDN link -->
+  <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="Index.css" />
+</head>
+
+<body>
+  <!--Logo-->
+  
+  <!--Navbar Start-->
+  <div class="h-16">
+    <header class="relative text-white h-full">
+      <nav aria-label="Top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="border-b border-gray-200">
+          <div class="flex h-16 items-center">
+
+            <button type="button" command="show-modal" commandfor="mobile-menu"
+              class="fixed top-4 right-4 z-50 rounded-md bg-[ #101a1f] p-2 text-gray-400 lg:hidden shadow-md">
+              <span class="absolute -inset-0.5"></span>
+              <span class="sr-only">Open menu</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"
+                class="w-6 h-6">
+                <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+
+
+            <el-popover-group class="group/popover-group hidden lg:ml-8 lg:block lg:self-stretch" id="underline">
+              <div class="flex h-full space-x-8">
+
+                <!-- Home -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./Home.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Home
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- About -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./About.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      About
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Resume -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./Resume.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Resume
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Portfolio -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./Projects.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Projects
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Services -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./Services.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Services
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Contact -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./Contact.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Contact
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+
+                <!--sign In-->
+                <div class="group/popover flex ">
+                  <div class="relative flex ml-24">
+                    <a href="./Login.html" class="relative flex items-center justify-center text-sm ml-96 font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Login
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+                <span aria-hidden="true" class="h-6 w-px bg-white mt-5"></span>
+
+                <!-- create account -->
+                <div class="group/popover flex">
+                  <div class="relative flex">
+                    <a href="./Register_Page.html" class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out 
+          text-white hover:text-blue-400">
+                      Create Account
+                      <span aria-hidden="true"
+                        class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"></span>
+                    </a>
+                  </div>
+                </div>
+
+              </div>
+            </el-popover-group>
+          </div>
+        </div>
+      </nav>
+    </header>
+  </div>
+  <!--Navbar End-->
+
+  <!-- Body Start-->
+
+  <div class="text text-center text-white mt-16">
+    <h1 class="text-6xl ">About</h1>
+    <p class="text-gray-400" id="about-para">I turn ideas into powerful digital solutions using clean code, creative
+      design, and full-stack expertise in Java.A problem-solver at heart, I craft seamless web experiences through thoughtful code and modern Java technologies.</p>
+  </div>
+
+
+  <div class="relative   py-24 sm:py-32 mt-5" id="imgs">
+    <div class="profile-img2 shadow-none block">
+      <img src="./img/Pradeep_Img.png" alt="" />
+    </div>
+    <div class="mx-auto max-w-7xl px-6 lg:px-8" id="main-body">
+      <div class="mx-auto max-w-2xl lg:mx-0">
+        <h6 class="text-1xl font-semibold tracking-tight text-gray-400 sm:text-1xl">
+          HELLO THERE ,
+        </h6>
+        <p class="mt-4  text-white text-5xl" id="intro">
+          <span class="text-blue-400">Hi, I'm Pradeep </span>- a calm-minded creative developer crafting serene digital
+          journeys
+        </p>
+
+        <p class="mt-8  text-gray-400">
+          Driven by the power of technology, passionate about creating impactful digital
+          solutions, I leverage my expertise in Java Full-Stack development to transform ideas into seamless, end-to-end
+          applications. I have completed my Bachelor’s degree in Computer Applications from MMCC, affiliated with
+          Savitribai Phule Pune University, and I am currently pursuing my MCA at DIMR College.
+        </p>
+
+        <p class="mt-8 text-gray-400">
+          I’ve developed projects like PetConnect, a pet adoption platform, and an e-commerce website for shoes. These
+          helped me gain hands-on experience in HTML, CSS, JavaScript, and SQL.
+          Along with that I built my strength like creative thinker, Quick learner, result -oriented deor
+        </p>
+
+        <div class="space-x-4 flex mt-4" id="button">
+          <a href="./Projects.html" class="px-6 py-3 mt-8 w-42 bg-gray-800 text-[#45a3d2] flex items-center rounded-md">
+            View My Work
+            <span class="ml-2">
+              <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                fill="#45a3d2">
+                <path d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="./resume.pdf" download class="px-6 py-3 h-12 mt-8 flex border border-none text-[#45a3d2] rounded-md">
+            Download Resume
+            <span class="ml-2">
+              <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"
+                fill="#45a3d2">
+                <path
+                  d="M480-320 280-520l56-58 104 104v-326h80v326l104-104 56 58-200 200ZM240-160q-33 0-56.5-23.5T160-240v-120h80v120h480v-120h80v120q0 33-23.5 56.5T720-160H240Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+      </div>
+
+
+
+      <!-- Timeline Section -->
+      <div>
+        <h1 class="text-6xl text-center mt-24 mr-6 text-white">Education</h1>
+
+        <div class="flex flex-col sm:flex-row justify-between w-full max-w-6xl mt-16 ml-8 border-gray-700 pt-12">
+          <!-- Item 1 -->
+          <div class="relative flex flex-col items-center sm:items-start">
+            <div class="w-3 h-3 bg-blue-500 rounded-full mb-3 shadow-[0_0_0_4px_white] "></div>
+            <p class="text-gray-400 text-sm">2020</p>
+            <h4 class="font-semibold text-white">School</h4>
+            <p class="text-gray-400 text-sm mt-1">Shri Fatthachand Jain Vidyalaya</p>
+
+          </div>
+
+          <!-- Item 2 -->
+          <div class="relative flex flex-col items-center sm:items-start">
+            <div class="w-3 h-3 bg-blue-500 rounded-full mb-3 shadow-[0_0_0_4px_white]"></div>
+            <p class="text-gray-400  text-sm">2022</p>
+            <h4 class="font-semibold text-white">Jr College</h4>
+            <p class="text-gray-400 text-sm mt-1">Shri Fatthachand Jain College of Science</p>
+
+          </div>
+
+          <!-- Item 3 -->
+          <div class="relative flex flex-col items-center sm:items-start">
+            <div class="w-3 h-3 bg-blue-500 rounded-full mb-3 shadow-[0_0_0_4px_white]"></div>
+            <p class="text-gray-400 text-sm">2025</p>
+            <h4 class="font-semibold text-white">Bachlore's Degree</h4>
+            <p class="text-gray-400 text-sm mt-1">Marathwada Mitra Mandal College of Commerce.</p>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="relative flex flex-col items-center sm:items-start">
+            <div class="w-3 h-3 bg-blue-500 rounded-full mb-3 shadow-[0_0_0_4px_white]"></div>
+            <p class="text-gray-400 text-sm">2027</p>
+            <h4 class="font-semibold text-white">Master's degree</h4>
+            <p class="text-gray-400 text-sm mt-1">DIMR College College of MCA</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text text-center text-white mt-32">
+      <p class="text-white" id="about-para2">Building clean and meaningful experiences through thoughtful code and quiet
+        design, inspired by my hobbies.</p>
+    </div>
+
+
+    <div class="flex gap-20 mt-8 ">
+      <div id="hobbies" class="hobbies-Lofi_beat ml-80">
+        <div class="space-x-4">
+          <button
+            class="px-6 py-3 mt-8 bg-gray-800 border border-blue-500 flex gap-2  text-white rounded-full transition"><svg
+              xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#45a3d2">
+              <path
+                d="M360-120H200q-33 0-56.5-23.5T120-200v-280q0-75 28.5-140.5t77-114q48.5-48.5 114-77T480-840q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-480v280q0 33-23.5 56.5T760-120H600v-320h160v-40q0-117-81.5-198.5T480-760q-117 0-198.5 81.5T200-480v40h160v320Zm-80-240h-80v160h80v-160Zm400 0v160h80v-160h-80Zm-400 0h-80 80Zm400 0h80-80Z" />
+            </svg>Lo-fi Beat
+          </button>
+        </div>
+      </div>
+      <div id="hobbies" class="hobbies-City_Walk">
+        <button
+          class="px-6 py-3 mt-8 bg-gray-800 border border-blue-500 flex gap-2  text-white rounded-full transition"><svg
+            xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#45a3d2">
+            <path
+              d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z" />
+          </svg>City_Walk</button>
+      </div>
+      <div id="hobbies" class="hobbies-Sketching ">
+        <button
+          class="px-6 py-3 mt-8 bg-gray-800 border border-blue-500 flex gap-2  text-white rounded-full transition"><svg
+            xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#45a3d2">
+            <path
+              d="m397-115-99-184-184-99 71-70 145 25 102-102-317-135 84-86 385 68 124-124q23-23 57-23t57 23q23 23 23 56.5T822-709L697-584l68 384-85 85-136-317-102 102 26 144-71 71Z" />
+          </svg>Travelling
+        </button>
+      </div>
+      <div id="hobbies" class="hobbies-">
+        <button
+          class="px-6 py-3 mt-8 bg-gray-800 border border-blue-500 flex gap-2  text-white rounded-full transition"><svg
+            xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#45a3d2">
+            <path
+              d="M200-80q-83 0-141.5-58.5T0-280q0-83 58.5-141.5T200-480q83 0 141.5 58.5T400-280q0 83-58.5 141.5T200-80Zm0-80q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Zm240-40v-200L312-512q-12-11-18-25.5t-6-30.5q0-16 6.5-30.5T312-624l112-112q12-12 27.5-18t32.5-6q17 0 32.5 6t27.5 18l76 76q28 28 64 44t76 16v80q-57 0-108.5-22T560-604l-32-32-96 96 88 92v248h-80Zm180-540q-33 0-56.5-23.5T540-820q0-33 23.5-56.5T620-900q33 0 56.5 23.5T700-820q0 33-23.5 56.5T620-740ZM760-80q-83 0-141.5-58.5T560-280q0-83 58.5-141.5T760-480q83 0 141.5 58.5T960-280q0 83-58.5 141.5T760-80Zm0-80q50 0 85-35t35-85q0-50-35-85t-85-35q-50 0-85 35t-35 85q0 50 35 85t85 35Z" />
+          </svg>Bike Riding
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="text text-center text-white mt-0">
+    <h1 class="text-6xl ">Skills</h1>
+    <p class="text-gray-400" id="about-para">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui impedit
+      dolore consequuntur maxime? Ipsa voluptatibus quae ratione vero repudiandae nemo voluptate laudantium eos nisi
+      quasi?</p>
+
+    <section class=" text-gray-100 ml-64 py-16 px-6 h-96">
+      <div class="max-w-8xl h-96 mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        <!-- Skill 1 -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+          <h3 class="text-lg font-semibold text-white mb-2">HTML</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            Sed ut perspiciatis unde omnis iste natus error sit voluptatem.
+          </p>
+          <div class="flex items-center justify-between mb-2">
+            <span></span>
+            <span class="text-sm font-medium">90%</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5">
+            <div class="bg-blue-400 h-2.5 rounded-full w-[90%]"></div>
+          </div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+          <h3 class="text-lg font-semibold text-white mb-2">CSS</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            Nemo enim ipsam voluptatem quia voluptas sit aspernatur.
+          </p>
+          <div class="flex items-center justify-between mb-2">
+            <span></span>
+            <span class="text-sm font-medium">90%</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5">
+            <div class="bg-blue-400 h-2.5 rounded-full w-[90%]"></div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+          <h3 class="text-lg font-semibold text-white mb-2">JavaScript</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            Neque porro quisquam est qui dolorem ipsum quia dolor.
+          </p>
+          <div class="flex items-center justify-between mb-2">
+            <span></span>
+            <span class="text-sm font-medium">80%</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5">
+            <div class="bg-blue-400 h-2.5 rounded-full w-[80%]"></div>
+          </div>
+        </div><br>
+
+        <!-- Skill 3 -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+          <h3 class="text-lg font-semibold text-white mb-2">Bootstrap</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            Neque porro quisquam est qui dolorem ipsum quia dolor.
+          </p>
+          <div class="flex items-center justify-between mb-2">
+            <span></span>
+            <span class="text-sm font-medium">90%</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5">
+            <div class="bg-blue-400 h-2.5 rounded-full w-[90%]"></div>
+          </div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+          <h3 class="text-lg font-semibold text-white mb-2">Tailwind CSS</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            Neque porro quisquam est qui dolorem ipsum quia dolor.
+          </p>
+          <div class="flex items-center justify-between mb-2">
+            <span></span>
+            <span class="text-sm font-medium">80%</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5">
+            <div class="bg-blue-400 h-2.5 rounded-full w-[80%]"></div>
+          </div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="bg-gray-800 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+          <h3 class="text-lg font-semibold text-white mb-2">React JS</h3>
+          <p class="text-gray-400 text-sm mb-4">
+            beautiful React divider line component
+          </p>
+          <div class="flex items-center justify-between mb-2">
+            <span></span>
+            <span class="text-sm font-medium">30%</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5">
+            <div class="bg-blue-400 h-2.5 rounded-full w-[30%]"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <div class="bg-black h-12 py-24 sm:py-32 mt-32">
+      <div class="flex mt-[-20px]">
+        <a href="#" class="z-30 ml-12">
+          <div
+            class="p-2 border border-blue-500 rounded-full overflow-hidden w-16 h-16 bg-gray-200 flex items-center justify-center">
+            <img src="./img/co-founder.jpg" alt="04" class="w-full h-full object-cover rounded-full">
+          </div>
+        </a>
+
+        <a href="#" class="z-20 ml-[-20px] hover:z-30">
+          <div
+            class="p-2 border border-blue-500 rounded-full overflow-hidden w-16 h-16 bg-gray-200 flex items-center justify-center">
+            <img src="./img/director2.jpg" alt="03" class="w-full h-full object-cover rounded-full">
+          </div>
+        </a>
+
+        <a href="#" class="z-10 ml-[-10px] hover:z-20">
+          <div
+            class="p-2 border border-blue-500 rounded-full overflow-hidden w-16 h-16 bg-gray-200 flex items-center justify-center">
+            <img src="./img/Mentor.jpg" alt="02" class="w-full h-full object-cover rounded-full">
+          </div>
+        </a>
+
+        <a href="#" class="z-0 ml-[-10px] hover:z-10">
+          <div
+            class="p-2 border border-blue-500 rounded-full overflow-hidden w-16 h-16 bg-gray-200 flex items-center justify-center">
+            <img src="./img/manager.jpg" alt="01" class="w-full h-full object-cover rounded-full">
+          </div>
+        </a>
+      </div>
+
+      <div class="mx-auto max-w-5xl px-6 lg:px-8 mt-[-70px] ml-96">
+        <dl class="grid grid-cols-1 gap-x-8 gap-y-16 text-center lg:grid-cols-3 ">
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-white">Project Succesfully completed</dt>
+            <dd class="order-first text-3xl font-semibold tracking-tight text-white sm:text-5xl" id="people"
+              data-value="500">50+</dd>
+          </div>
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-white">People Likes Project</dt>
+            <dd class="order-first text-3xl font-semibold tracking-tight text-white sm:text-5xl" id="likes"
+              data-value="1500">350+</dd>
+          </div>
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-white">Numbers of working hours</dt>
+            <dd class="order-first text-3xl font-semibold tracking-tight text-white sm:text-5xl" id="hours">120+</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+
+  <!--Review Section-->
+
+  <section class="review">
+    <h1 class="text-white">What People Say About My Projects</h1>
+    <div class="review_section ">
+      <div class="boxes bg-gray-800 rounded-3xl" id="review1">
+        <p class="stars2">★★★★★</p>
+        <p>“Felis semper duis massa scelerisque ac amet porttitor ac tellus venenatis aliquam varius mauris integer”</p>
+        <div class="img_names">
+          <a href=""><img src="./img/director2.jpg" alt=""></a>
+          <p class="names">John Doe</p>
+        </div>
+      </div>
+      <div class="boxes bg-gray-800 rounded-3xl" id="review2">
+        <p class="stars2">★★★★★</p>
+        <p>“Non malesuada fringilla non varius odio in id pellentesque aliquam volutpat sapien faucibus ”</p>
+        <div class="img_names">
+          <a href=""><img src="./img/co-founder.jpg" alt=""></a>
+          <p class="names">Smith Warn </p>
+        </div>
+      </div>
+      <div class="boxes bg-gray-800  rounded-3xl" id="review3">
+        <p class="stars2">★★★★★</p>
+        <p>“Tortor suspendisse tincidunt accumsan platea pellentesque hac. Lorem ipsum dolor sit amet.”</p>
+        <div class="img_names">
+          <a href=""><img src="./img/Mentor.jpg" alt=""></a>
+          <p class="names">Devid Miller</p>
+        </div>
+      </div>
+    </div>
+    <h3>4.8 average rating from 400 reviews</h3>
+
+  </section>
+  <!--Body End-->
+
+  <!--Footer Section-->
+  <hr class="mt-24 border-t-0.1 border-gray-800 my-4">
+  <div class="mt-8 text-center">
+    <h5 class="text-white">© Copyright <span class="text-blue-400">PG Portfolio</span> All Rights Reserved</h5>
+    <div class="flex ml-[42vw] gap-5 mt-4" id="icons">
+      <div class="icon border p-2 rounded-full hover:bg-blue-400 hover:border-none" id="icon-twitter">
+        <img src="./img/twitter.png" alt="" srcset="" class="w-7 h-7 rounded-full object-cover ">
+      </div>
+      <div class="icon border p-2 rounded-full hover:bg-blue-500 hover:border-none" id="icon-linkedin">
+        <img src="./img/linkedin.png" alt="" srcset="" class="w-7 h-7 rounded-full object-cover ">
+      </div>
+      <div class="icon border p-2 rounded-full hover:bg-green-500 hover:border-none" id="icon-github">
+        <img src="./img/github.png" alt="" srcset="" class="w-7 h-7 rounded-full object-cover ">
+      </div>
+      <div class="icon border p-2 rounded-full hover:bg-blue-400 hover:border-none" id="icon-facebook">
+        <img src="./img/facebook.png" alt="" srcset="" class="w-7 h-7 rounded-full object-cover ">
+      </div>
+    </div>
+    <h5 class="text-white mt-4 mb-8">Design by <span class="text-blue-400">Pradeep Gauddab</span></h5>
+  </div>
+
+
+  <div class="arrow bg-gray-800  h-10 w-10 border border-gray-700 rounded-md">
+    <button class="pt-2 text-white"><a href="#"><ion-icon name="arrow-up"></ion-icon></a></button>
+  </div>
+
+  <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+  <script src="index.js"></script>
+</body>
+
+</html>

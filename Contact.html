@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN link -->
+    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1"
+      type="module"
+    ></script>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="Index.css" />
+  </head>
+
+  <body>
+
+    <!--Navbar Start-->
+    <div class="h-16">
+      <header class="relative text-white h-full">
+        <nav aria-label="Top" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div class="border-b border-gray-200">
+            <div class="flex h-16 items-center">
+              <button
+                type="button"
+                command="show-modal"
+                commandfor="mobile-menu"
+                class="fixed top-4 right-4 z-50 rounded-md bg-[ #101a1f] p-2 text-gray-400 lg:hidden shadow-md"
+              >
+                <span class="absolute -inset-0.5"></span>
+                <span class="sr-only">Open menu</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  aria-hidden="true"
+                  class="w-6 h-6"
+                >
+                  <path
+                    d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+
+              <el-popover-group
+                class="group/popover-group hidden lg:ml-8 lg:block lg:self-stretch"
+                id="underline"
+              >
+                <div class="flex h-full space-x-8">
+                  <!-- Home -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="./Home.html"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Home
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- About -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="./About.html"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        About
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Resume -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="./Resume.html"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Resume
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Portfolio -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="./Projects.html"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Projects
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Services -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="./Services.html"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Services
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Contact -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="#contact"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Contact
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!--sign In-->
+                  <div class="group/popover flex">
+                    <div class="relative flex ml-24">
+                      <a
+                        href="./Login.html"
+                        class="relative flex items-center justify-center text-sm ml-96 font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Login
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+                  <span
+                    aria-hidden="true"
+                    class="h-6 w-px bg-white mt-5"
+                  ></span>
+
+                  <!-- create account -->
+                  <div class="group/popover flex">
+                    <div class="relative flex">
+                      <a
+                        href="./Register_Page.html"
+                        class="relative flex items-center justify-center text-sm font-medium transition-colors duration-200 ease-out text-white hover:text-blue-400"
+                      >
+                        Create Account
+                        <span
+                          aria-hidden="true"
+                          class="absolute inset-x-0 -bottom-px z-30 h-0.5 bg-transparent duration-200 ease-in group-hover:bg-indigo-600"
+                        ></span>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </el-popover-group>
+            </div>
+          </div>
+        </nav>
+      </header>
+    </div>
+    <!--Navbar End-->
+
+    <!-- Body Start-->
+
+    <div class="text text-center text-white mt-16">
+      <h1 class="text-6xl">Contact</h1>
+      <p class="text-gray-400 text-center" id="about-para">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qui impedit
+        dolore consequuntur maxime? Ipsa voluptatibus quae ratione vero
+        repudiandae nemo voluptate laudantium eos nisi quasi?
+      </p>
+    </div>
+
+    <section class="text-gray-300 py-16 px-8">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+        <!-- Contact Info -->
+        <div class="bg-[#141f26] p-12 rounded-2xl shadow-md">
+          <h2 class="text-4xl font-semibold text-white mb-4">Contact Info</h2>
+          <p class="text-gray-400 mb-6">
+            Praesent sapien massa, convallis a pellentesque nec, egestas non
+            nisi. Vestibulum ante ipsum primis.
+          </p>
+
+          <!-- Location -->
+          <div class="flex items-start mb-6">
+            <span
+              class="text-white mt-1 text-3xl mr-3 p-3 hover:bg-blue-400 rounded-full"
+            >
+              <ion-icon name="location"></ion-icon>
+            </span>
+            <div>
+              <h4 class="text-2xl font-semibold">Our Location</h4>
+              <p>Pimpri-chinchwad, pune<br />Maharashtra, INDIA 411017</p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="flex items-start mb-6">
+            <span
+              class="text-white text-3xl mr-3 p-3 hover:bg-blue-400 rounded-full"
+            >
+              <ion-icon name="call"></ion-icon>
+            </span>
+            <div>
+              <h4 class="text-white text-2xl font-semibold">Phone Number</h4>
+              <p>+91 7798405848<br />+91 8007552013</p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex items-start">
+            <span
+              class="text-white text-3xl mr-3 p-3 hover:bg-blue-400 rounded-full"
+            >
+              <ion-icon name="mail" class="text-certer"></ion-icon>
+            </span>
+            <div>
+              <h4 class="text-white text-2xl font-semibold">Email Address</h4>
+              <p>pradeepgauddab@gmail.com<br />vijaypawar8002@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Get In Touch -->
+        <div class="bg-[#141f26] p-12 rounded-2xl">
+          <h2 class="text-2xl font-semibold text-white mb-4">Get In Touch</h2>
+          <p class="text-gray-400 mb-6">
+            Praesent sapien massa, convallis a pellentesque nec, egestas non
+            nisi. Vestibulum ante ipsum primis.
+          </p>
+
+          <form class="space-y-4">
+            <div class="flex flex-col md:flex-row md:space-x-4">
+              <input
+                type="text"
+                placeholder="Your Name"
+                class="w-full p-3 rounded-md bg-[#1f2937] text-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 mb-4 md:mb-0"
+              />
+              <input
+                type="email"
+                placeholder="Your Email"
+                class="w-full p-3 rounded-md bg-[#1f2937] text-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+              />
+            </div>
+
+            <input
+              type="text"
+              placeholder="Subject"
+              class="w-full p-3 rounded-md bg-[#1f2937] text-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+
+            <textarea
+              placeholder="Message"
+              rows="5"
+              class="w-full p-3 rounded-md bg-[#1f2937] text-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            ></textarea>
+
+            <button
+              type="submit"
+              class="ml-[10em] text-white px-6 py-3 p-6 rounded-md transition duration-300 focus:border border-blue-500 focus:rounded-full"
+            >
+              Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <hr class="mt-24 border-t-0.1 border-gray-800 my-4" />
+    <div class="mt-8 text-center">
+      <h5 class="text-white">
+        © Copyright <span class="text-blue-400">PG Portfolio</span> All Rights
+        Reserved
+      </h5>
+      <div class="flex ml-[42vw] gap-5 mt-4" id="icons">
+        <div
+          class="icon border p-2 rounded-full hover:bg-blue-400 hover:border-none"
+          id="icon-twitter"
+        >
+          <img
+            src="./img/twitter.png"
+            alt=""
+            srcset=""
+            class="w-7 h-7 rounded-full object-cover"
+          />
+        </div>
+        <div
+          class="icon border p-2 rounded-full hover:bg-blue-500 hover:border-none"
+          id="icon-linkedin"
+        >
+          <img
+            src="./img/linkedin.png"
+            alt=""
+            srcset=""
+            class="w-7 h-7 rounded-full object-cover"
+          />
+        </div>
+        <div
+          class="icon border p-2 rounded-full hover:bg-green-500 hover:border-none"
+          id="icon-github"
+        >
+          <img
+            src="./img/github.png"
+            alt=""
+            srcset=""
+            class="w-7 h-7 rounded-full object-cover"
+          />
+        </div>
+        <div
+          class="icon border p-2 rounded-full hover:bg-blue-400 hover:border-none"
+          id="icon-facebook"
+        >
+          <img
+            src="./img/facebook.png"
+            alt=""
+            srcset=""
+            class="w-7 h-7 rounded-full object-cover"
+          />
+        </div>
+      </div>
+      <h5 class="text-white mt-4 mb-8">
+        Design by <span class="text-blue-400">Pradeep Gauddab</span>
+      </h5>
+    </div>
+
+    <!-- Font Awesome (for icons) -->
+    <div class="arrow bg-gray-800 h-10 w-10 border border-gray-700 rounded-md">
+      <button class="pt-2 text-white">
+        <a href="#"><ion-icon name="arrow-up"></ion-icon></a>
+      </button>
+    </div>
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+  </body>
+</html>
