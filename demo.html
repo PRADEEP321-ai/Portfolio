@@ -1,44 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Scroll to Top Button</title>
-  <style>
-    /* Style for the button */
-    #scrollToTopBtn {
-      position: fixed;
-      bottom: 30px;
-      right: 30px;
-      display: none;
-      background-color: #007bff;
-      color: white;
-      border: none;
-      padding: 12px 16px;
-      border-radius: 8px;
-      cursor: pointer;
-      font-size: 18px;
-      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-      transition: all 0.3s ease;
-    }
-
-    #scrollToTopBtn:hover {
-      background-color: #0056b3;
-      transform: scale(1.1);
-    }
-  </style>
+  <title>Document</title>
 </head>
-
 <body>
-  <div style="height:1500px;">
-    <h1>Scroll down to see the button</h1>
-  </div>
+  <div class="flex justify-center flex-wrap gap-3 mb-10" id="buttonContainer">
+  <button class="bg-blue-600 text-white px-4 py-2 rounded-full">All</button>
+  <button class="bg-gray-800 text-gray-300 px-4 py-2 rounded-full hover:bg-blue-600 hover:text-white">
+    HTML CSS
+  </button>
+  <button
+    class="bg-gray-800 text-gray-300 px-4 py-2 rounded-full hover:bg-blue-600 hover:text-white"
+    onclick="getDivContent()"
+  >
+    JavaScript
+  </button>
+  <button class="bg-gray-800 text-gray-300 px-4 py-2 rounded-full hover:bg-blue-600 hover:text-white">
+    Bootstrap
+  </button>
+  <button class="bg-gray-800 text-gray-300 px-4 py-2 rounded-full hover:bg-blue-600 hover:text-white">
+    TailwindCss
+  </button>
+  <button class="bg-gray-800 text-gray-300 px-4 py-2 rounded-full hover:bg-blue-600 hover:text-white">
+    Reactjs
+  </button>
+</div>
 
-  <!-- Scroll to Top Button -->
-  <button id="scrollToTopBtn">↑ Top</button>
+<script>
+  function getDivContent() {
+    // Get the div element by ID
+    const div = document.getElementById("buttonContainer");
 
-  <script src="script.js"></script>
+    // Get the entire HTML content inside the div
+    const divContent = div.innerHTML;
+
+    // Display it (you can also console.log or process it)
+    alert(divContent);
+
+    // OR if you want to see it in console:
+    console.log(divContent);
+  }
+</script>
+
 </body>
-
 </html>

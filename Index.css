@@ -259,7 +259,7 @@ nav a:hover::after {
 }
 
 .review .boxes {
-    height: 250px;
+    height: 300px;
     width: 400px;
 
     display: inline-block;
@@ -343,4 +343,14 @@ nav a:hover::after {
     100% {
         transform: translateY(0px);
     }
+}
+.service:hover{
+    transition: 0.5s;
+    transform: translateY(-12px);
+}
+.service:hover ion-icon{
+    transition: 1s;
+    transform: rotateY(180deg);
+    background-color: rgb(31, 158, 208);
+    color: white;
 }
